@@ -45,10 +45,8 @@ network-monitor/
 ├── requirements.txt
 └── README.md
 
-⚙️ Installation
-Clone the repository
-git clone https://github.com/yourusername/network-monitor.git
-cd network-monitor
+
+
 Install dependencies
 pip install -r requirements.txt
 
